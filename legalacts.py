@@ -57,7 +57,6 @@ COMMIT_EVERY = 30 * 60
 FAIL_LIMIT = 10
 RETRY_FIRST = 2 * 60
 RETRY_NEXT = 10 * 60
-LATE_SPAN = int(os.environ.get("LATE_SPAN", "99"))   # колко празни години на акта да се търпят, преди номерът да се сметне за несъществуващ (15.12: хваща мълчаливите дела, решени години по-късно; 99 = до 2020)
 CYCLE_LIMIT = int(os.environ.get("CYCLE_LIMIT", "1400"))   # заявки в един цикъл
 CYCLE_PAUSE = int(os.environ.get("CYCLE_PAUSE_MIN", "30")) * 60
 BLOCK_PAUSE = int(os.environ.get("BLOCK_PAUSE_MIN", "30")) * 60   # след 3 поредни блокирани машини (отделно от цикъла; 15.12)
@@ -502,10 +501,8 @@ def probe_number(task, store, cy, kind, n, late=True):
         total += f
         if final:
             break
-        if total == 0:
-            span = LATE_SPAN if late else 0   # late=False (първите 75% при известен край): само годината на делото
-            if ay >= cy + span:
-                break                         # нищо до година+span -> несъществуващ номер
+        if total == 0 and (ay > cy or not late):
+            break                         # late=False: празен номер в първите 75% от годината - без следващата година
         ay += 1
     return total
 
