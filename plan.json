@@ -108,7 +108,8 @@
    2016,
    2015
   ],
-  "size_2021": 2276
+  "size_2021": 2276,
+  "last_act_year": 2022
  },
  {
   "court": "adms_kyustendil",
@@ -146,7 +147,8 @@
    2016,
    2015
   ],
-  "size_2021": 625
+  "size_2021": 625,
+  "last_act_year": 2022
  },
  {
   "court": "rs_sofia",
@@ -602,7 +604,8 @@
    2011,
    2010
   ],
-  "size_2021": 2276
+  "size_2021": 2276,
+  "last_act_year": 2022
  },
  {
   "court": "adms_kyustendil",
@@ -638,7 +641,8 @@
    2011,
    2010
   ],
-  "size_2021": 625
+  "size_2021": 625,
+  "last_act_year": 2022
  },
  {
   "court": "rs_sofia",
