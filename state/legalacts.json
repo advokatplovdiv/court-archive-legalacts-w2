@@ -2,13 +2,13 @@
  "task": 1,
  "year_i": 5,
  "kind_i": 0,
- "n": 274,
- "misses": 1,
+ "n": 317,
+ "misses": 5,
  "done_tasks": [
   "os_burgas"
  ],
- "pause_until": 0,
- "cycle_reqs": 1285,
+ "pause_until": 1797448721.6845026,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
