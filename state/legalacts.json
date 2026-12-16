@@ -1,15 +1,15 @@
 {
  "task": 1,
  "year_i": 4,
- "kind_i": 0,
- "n": 118,
- "misses": 1,
+ "kind_i": 1,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_burgas"
  ],
- "pause_until": 1797439574.1339421,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 602,
+ "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
