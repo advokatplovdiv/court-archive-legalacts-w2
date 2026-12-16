@@ -11,12 +11,7 @@
  "cycle_reqs": 558,
  "disc": 1,
  "blocked_runs": 0,
- "gapq": [
-  [
-   1,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_burgas": {
@@ -49,6 +44,13 @@
     "probed": 341,
     "found_cases": 56,
     "acts": 57
+   }
+  },
+  "os_silistra": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
