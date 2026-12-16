@@ -7,8 +7,44 @@
  "done_tasks": [
   "os_burgas"
  ],
- "pause_until": 1797404695.6325214,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 0,
  "disc": 1,
- "blocked_runs": 0
+ "blocked_runs": 0,
+ "gapq": [
+  [
+   0,
+   2019
+  ],
+  [
+   0,
+   2018
+  ],
+  [
+   0,
+   2017
+  ],
+  [
+   0,
+   2016
+  ],
+  [
+   0,
+   2015
+  ],
+  [
+   1,
+   2020
+  ]
+ ],
+ "gapv": 1,
+ "gapstats": {
+  "os_burgas": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  }
+ }
 }

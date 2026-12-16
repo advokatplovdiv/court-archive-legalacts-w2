@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w2",
- "updated": "2026-12-16 06:49 UTC",
+ "updated": "2026-12-16 07:04 UTC",
  "tasks": [
   {
    "court": "os_burgas",
@@ -35,26 +35,6 @@
   {
    "court": "adms_blagoevgrad",
    "label": "АдмС Благоевград",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_kyustendil",
-   "label": "АдмС Кюстендил",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_smolyan",
-   "label": "АдмС Смолян",
    "phase": 1,
    "years": "2020-2015",
    "state": "чака",
@@ -175,26 +155,6 @@
   {
    "court": "rs_belogradchik",
    "label": "РС Белоградчик",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "rs_dryanovo",
-   "label": "РС Дряново",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "rs_tryavna",
-   "label": "РС Трявна",
    "phase": 1,
    "years": "2020-2015",
    "state": "чака",
