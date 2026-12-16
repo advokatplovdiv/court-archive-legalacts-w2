@@ -8,7 +8,7 @@
   "os_burgas"
  ],
  "pause_until": 0,
- "cycle_reqs": 408,
+ "cycle_reqs": 883,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
@@ -49,9 +49,9 @@
     "acts": 42
    },
    "2016": {
-    "probed": 218,
-    "found_cases": 19,
-    "acts": 24
+    "probed": 381,
+    "found_cases": 37,
+    "acts": 42
    }
   }
  },
@@ -1657,5 +1657,5 @@
    605
   ]
  ],
- "gi": 218
+ "gi": 381
 }
