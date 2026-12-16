@@ -14,10 +14,6 @@
  "gapq": [
   [
    0,
-   2019
-  ],
-  [
-   0,
    2018
   ],
   [
@@ -41,6 +37,11 @@
  "gapstats": {
   "os_burgas": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
