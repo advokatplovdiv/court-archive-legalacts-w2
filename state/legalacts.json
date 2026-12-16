@@ -1,7 +1,7 @@
 {
  "task": 2,
  "year_i": 2,
- "kind_i": 0,
+ "kind_i": 1,
  "n": 1,
  "misses": 0,
  "done_tasks": [
@@ -9,7 +9,7 @@
   "os_silistra"
  ],
  "pause_until": 0,
- "cycle_reqs": 416,
+ "cycle_reqs": 1162,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
