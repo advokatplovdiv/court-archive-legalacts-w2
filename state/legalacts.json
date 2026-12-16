@@ -1,14 +1,14 @@
 {
  "task": 1,
  "year_i": 5,
- "kind_i": 1,
- "n": 232,
- "misses": 50,
+ "kind_i": 2,
+ "n": 49,
+ "misses": 12,
  "done_tasks": [
   "os_burgas"
  ],
  "pause_until": 0,
- "cycle_reqs": 384,
+ "cycle_reqs": 909,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
