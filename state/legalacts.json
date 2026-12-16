@@ -8,15 +8,10 @@
   "os_burgas"
  ],
  "pause_until": 0,
- "cycle_reqs": 366,
+ "cycle_reqs": 629,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   1,
-   2016
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_burgas": {
@@ -71,6 +66,11 @@
     "probed": 98,
     "found_cases": 7,
     "acts": 7
+   },
+   "2016": {
+    "probed": 87,
+    "found_cases": 5,
+    "acts": 5
    }
   }
  }
