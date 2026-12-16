@@ -12,12 +12,7 @@
  "cycle_reqs": 1169,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   2,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_burgas": {
@@ -82,6 +77,13 @@
     "probed": 196,
     "found_cases": 7,
     "acts": 7
+   }
+  },
+  "os_kardzhali": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
