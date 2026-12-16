@@ -1,13 +1,13 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w2",
- "updated": "2026-12-16 05:20 UTC",
+ "updated": "2026-12-16 05:34 UTC",
  "tasks": [
   {
    "court": "os_burgas",
    "label": "ОС Бургас",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 8414,
    "other": 5460
@@ -17,10 +17,10 @@
    "label": "ОС Силистра",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 05 № 237",
+   "decisions": 58,
+   "other": 54
   },
   {
    "court": "os_kardzhali",
@@ -229,8 +229,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 58,
+   "other": 54
   },
   {
    "court": "os_kardzhali",
