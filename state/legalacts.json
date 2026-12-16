@@ -1,17 +1,22 @@
 {
  "task": 1,
- "year_i": 4,
- "kind_i": 2,
- "n": 168,
+ "year_i": 5,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_burgas"
  ],
- "pause_until": 1797443895.8468323,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 366,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   1,
+   2016
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_burgas": {
