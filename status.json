@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w2",
- "updated": "2026-12-16 16:15 UTC",
+ "updated": "2026-12-16 16:25 UTC",
  "tasks": [
   {
    "court": "os_burgas",
@@ -19,8 +19,8 @@
    "years": "2020-2015",
    "state": "върви",
    "at": "2016 вид 05 № 1",
-   "decisions": 741,
-   "other": 680
+   "decisions": 745,
+   "other": 683
   },
   {
    "court": "os_kardzhali",
@@ -189,8 +189,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 741,
-   "other": 680
+   "decisions": 745,
+   "other": 683
   },
   {
    "court": "os_kardzhali",
