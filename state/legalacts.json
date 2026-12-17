@@ -12,12 +12,7 @@
  "cycle_reqs": 0,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   2,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_burgas": {
