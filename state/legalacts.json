@@ -9,7 +9,7 @@
   "os_silistra"
  ],
  "pause_until": 0,
- "cycle_reqs": 0,
+ "cycle_reqs": 244,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
@@ -106,7 +106,7 @@
     "acts": 0
    },
    "2015": {
-    "probed": 44,
+    "probed": 88,
     "found_cases": 0,
     "acts": 0
    }
@@ -134,5 +134,5 @@
    "09"
   ]
  ],
- "vi": 4
+ "vi": 5
 }
