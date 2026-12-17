@@ -1,16 +1,16 @@
 {
  "task": 2,
  "year_i": 3,
- "kind_i": 1,
- "n": 1,
- "misses": 0,
+ "kind_i": 2,
+ "n": 15,
+ "misses": 4,
  "done_tasks": [
   "os_burgas",
   "os_silistra"
  ],
  "pause_until": 0,
- "cycle_reqs": 475,
- "disc": 0,
+ "cycle_reqs": 1010,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
