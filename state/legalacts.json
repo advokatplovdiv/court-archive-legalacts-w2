@@ -9,15 +9,10 @@
   "os_silistra"
  ],
  "pause_until": 0,
- "cycle_reqs": 894,
+ "cycle_reqs": 1142,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   2,
-   2018
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_burgas": {
@@ -92,6 +87,11 @@
    },
    "2019": {
     "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2018": {
+    "probed": 248,
     "found_cases": 0,
     "acts": 0
    }
