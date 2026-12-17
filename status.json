@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w2",
- "updated": "2026-12-16 23:31 UTC",
+ "updated": "2026-12-17 00:10 UTC",
  "tasks": [
   {
    "court": "os_burgas",
@@ -28,9 +28,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2018 вид 01 № 209",
-   "decisions": 129,
-   "other": 43
+   "at": "2018 вид 09 № 175",
+   "decisions": 166,
+   "other": 44
   },
   {
    "court": "rs_sofia",
@@ -189,8 +189,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 129,
-   "other": 43
+   "decisions": 166,
+   "other": 44
   },
   {
    "court": "adms_blagoevgrad",
