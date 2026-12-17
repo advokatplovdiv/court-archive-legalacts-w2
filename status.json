@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w2",
- "updated": "2026-12-17 08:12 UTC",
+ "updated": "2026-12-17 08:42 UTC",
  "tasks": [
   {
    "court": "os_burgas",
@@ -27,7 +27,7 @@
    "label": "ОС Кърджали",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 663,
    "other": 226
@@ -37,10 +37,10 @@
    "label": "СРС",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 01 № 163",
+   "decisions": 4,
+   "other": 253
   },
   {
    "court": "rs_pazardzhik",
@@ -229,8 +229,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 4,
+   "other": 253
   },
   {
    "court": "rs_pazardzhik",
