@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w2",
- "updated": "2026-12-20 07:31 UTC",
+ "updated": "2026-12-20 08:02 UTC",
  "tasks": [
   {
    "court": "os_burgas",
@@ -38,9 +38,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2020 вид 02 № 1072",
-   "decisions": 411,
-   "other": 7286
+   "at": "2020 вид 02 № 1516",
+   "decisions": 460,
+   "other": 7290
   },
   {
    "court": "rs_pazardzhik",
@@ -229,8 +229,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 411,
-   "other": 7286
+   "decisions": 460,
+   "other": 7290
   },
   {
    "court": "rs_pazardzhik",
