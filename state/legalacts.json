@@ -2,15 +2,15 @@
  "task": 3,
  "year_i": 1,
  "kind_i": 0,
- "n": 9299,
- "misses": 13,
+ "n": 9584,
+ "misses": 3,
  "done_tasks": [
   "os_burgas",
   "os_silistra",
   "os_kardzhali"
  ],
  "pause_until": 0,
- "cycle_reqs": 633,
+ "cycle_reqs": 1344,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
