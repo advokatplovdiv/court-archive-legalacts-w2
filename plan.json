@@ -98,58 +98,6 @@
   ]
  },
  {
-  "court": "rs_haskovo",
-  "label": "РС Хасково",
-  "code": "RC564",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 5176,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
-  "court": "rs_razgrad",
-  "label": "РС Разград",
-  "code": "RC333",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 3895,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
   "court": "rs_silistra",
   "label": "РС Силистра",
   "code": "RC342",
