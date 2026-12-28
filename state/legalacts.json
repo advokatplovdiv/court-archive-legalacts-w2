@@ -2,7 +2,7 @@
  "task": 3,
  "year_i": 1,
  "kind_i": 0,
- "n": 63684,
+ "n": 63833,
  "misses": 1,
  "done_tasks": [
   "os_burgas",
@@ -10,7 +10,7 @@
   "os_kardzhali"
  ],
  "pause_until": 0,
- "cycle_reqs": 458,
+ "cycle_reqs": 1024,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
