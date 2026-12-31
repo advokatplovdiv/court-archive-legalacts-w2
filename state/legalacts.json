@@ -2,17 +2,17 @@
  "task": 3,
  "year_i": 1,
  "kind_i": 1,
- "n": 10896,
- "misses": 9,
+ "n": 10949,
+ "misses": 0,
  "done_tasks": [
   "os_burgas",
   "os_silistra",
   "os_kardzhali"
  ],
- "pause_until": 1798695521.9050891,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 0,
  "disc": 1,
- "blocked_runs": 0,
+ "blocked_runs": 1,
  "gapq": [],
  "gapv": 1,
  "gapstats": {
