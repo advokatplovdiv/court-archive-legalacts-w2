@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w2",
- "updated": "2027-01-01 03:53 UTC",
+ "updated": "2027-01-01 04:04 UTC",
  "tasks": [
   {
    "court": "os_burgas",
@@ -41,9 +41,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2019 вид 02 № 20842",
+   "at": "2019 вид 02 № 20925",
    "from": "",
-   "decisions": 11219,
+   "decisions": 11220,
    "other": 16338
   },
   {
@@ -142,7 +142,7 @@
    "state": "чака",
    "at": "",
    "from": "",
-   "decisions": 11219,
+   "decisions": 11220,
    "other": 16338
   },
   {
