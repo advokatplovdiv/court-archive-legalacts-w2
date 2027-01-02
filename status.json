@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w2",
- "updated": "2027-01-02 02:36 UTC",
+ "updated": "2027-01-02 03:14 UTC",
  "tasks": [
   {
    "court": "os_burgas",
@@ -41,9 +41,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2018 вид 01 № 8950",
+   "at": "2018 вид 02 № 28",
    "from": "",
-   "decisions": 12716,
+   "decisions": 12717,
    "other": 16535
   },
   {
@@ -142,7 +142,7 @@
    "state": "чака",
    "at": "",
    "from": "",
-   "decisions": 12716,
+   "decisions": 12717,
    "other": 16535
   },
   {
@@ -236,28 +236,6 @@
   {
    "court": "rs_pavlikeni",
    "label": "РС Павликени",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "from": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "rs_berkovitsa",
-   "label": "РС Берковица",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "from": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "rs_belogradchik",
-   "label": "РС Белоградчик",
    "phase": 2,
    "years": "2014-2010",
    "state": "чака",
